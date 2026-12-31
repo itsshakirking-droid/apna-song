@@ -1,0 +1,34 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Apna Song</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header>
+      <div class="brand">Apna Song</div>
+      <div class="search">
+        <input id="q" placeholder="Search Bollywood, Hollywood, Tollywood, Arabic, Brazil..." />
+        <button id="mic">Mic</button>
+        <button id="go">Search</button>
+      </div>
+      <button id="aiBtn">AI DJ</button>
+    </header>
+    <nav>
+      <button class="tab active" data-t="home">Home</button>
+      <button class="tab" data-t="library">Library</button>
+      <button class="tab" data-t="fav">Favorites</button>
+      <button class="tab" data-t="dl">Downloads</button>
+    </nav>
+    <div id="grid" class="grid"></div>
+  </div>
+  <div class="bar">
+    <span id="now">Select a song</span>
+    <audio id="audio" controls></audio>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

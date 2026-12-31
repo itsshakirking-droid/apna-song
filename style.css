@@ -1,0 +1,14 @@
+﻿body{margin:0;font-family:Segoe UI,sans-serif;background:linear-gradient(135deg,#140f2d,#3b1d60,#0f4c5c);color:#fff;padding-bottom:85px}
+.app{max-width:1050px;margin:auto;padding:18px}
+header{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.brand{font-size:24px;font-weight:700}
+.search{flex:1;display:flex;gap:8px;min-width:240px}
+input{flex:1;padding:10px 14px;border-radius:999px;border:0;outline:0}
+button{padding:10px 14px;border-radius:999px;border:0;cursor:pointer;font-weight:600}
+nav{display:flex;gap:8px;margin:16px 0;flex-wrap:wrap}
+.tab.active{background:#ff2e63;color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:14px}
+.card{background:rgba(255,255,255,.1);padding:12px;border-radius:14px}
+.card img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:10px}
+.bar{position:fixed;left:0;right:0;bottom:0;background:#111;padding:10px 16px;display:flex;gap:12px;align-items:center}
+audio{flex:1}
