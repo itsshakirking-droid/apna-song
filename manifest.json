@@ -1,0 +1,21 @@
+﻿{
+  "name": "Apna Song",
+  "short_name": "Apna Song",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#140924",
+  "theme_color": "#140924",
+  "icons": [
+    {
+      "src": "https://itsshakirking-droid.github.io/apna-song/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://itsshakirking-droid.github.io/apna-song/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
