@@ -3,10 +3,11 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#140924" />
   <title>Apna Song</title>
-  <link rel="stylesheet" href="style.css" />
-<link rel="manifest" href="manifest.json">
-<script>if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js")</script>
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="stylesheet" href="style.css?v=6" />
+  <script>if("serviceWorker"in navigator)navigator.serviceWorker.register("./sw.js")</script>
 </head>
 <body>
   <div class="app">
@@ -31,8 +32,6 @@
     <span id="now">Select a song</span>
     <audio id="audio" controls></audio>
   </div>
-  <script src="app.js"></script>
+  <script src="app.js?v=6"></script>
 </body>
 </html>
-
-
